@@ -287,6 +287,7 @@ footer{
 footer a{
     text-decoration: none;
     color: #ff6b35;
+    margin-left: 5px;
 }
 footer a:hover{
     color: #cd5930;
